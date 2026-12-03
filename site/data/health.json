@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-03 05:18 UTC",
+ "generated_at": "2026-12-03 07:38 UTC",
  "overall": "warning",
  "aborted": "",
  "counts": {
+  "positions": 13,
+  "mentors": 17967,
+  "funding": 23,
+  "grants": 22707
+ },
+ "previous_counts": {
   "positions": 13,
   "mentors": 18005,
   "funding": 23,
   "grants": 22749
  },
- "previous_counts": {
-  "positions": 21,
-  "mentors": 18019,
-  "funding": 23,
-  "grants": 22751
- },
  "sources": {
   "NSF Award Search": {
    "status": "ok",
-   "count": 3366,
+   "count": 3320,
    "last_ok": "2026-12-03",
    "note": "114 search terms"
   },
   "NIH RePORTER": {
    "status": "ok",
-   "count": 18673,
+   "count": 18677,
    "last_ok": "2026-12-03",
    "note": "62 search terms"
   },
@@ -45,18 +45,21 @@
    "note": "hand-checked adverts in data/curated/positions.json"
   },
   "EURAXESS": {
-   "status": "off",
+   "status": "failed",
    "count": 0,
-   "note": "switched off in config.yaml"
+   "last_ok": "never",
+   "note": "kept last good copy; 0 PhD adverts ({'listed': 0, 'opened': 0, 'cached': 0})"
   },
   "OpenAlex": {
    "status": "ok",
    "count": 3015,
    "last_ok": "2026-12-03",
-   "note": "92 new lookups today (73 matched); 3015 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
+   "note": "93 new lookups today (69 matched); 3015 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
   }
  },
- "warnings": [],
+ "warnings": [
+  "EURAXESS: failed (1 day(s) in a row), showing last good copy from never — 0 PhD adverts ({'listed': 0, 'opened': 0, 'cached': 0})"
+ ],
  "scholarships_to_review": [
   {
    "id": "chevening",
@@ -81,18 +84,6 @@
    "name": "Clarendon Scholarships",
    "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
    "reason": "official page unreachable 3+ days: GET https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/"
-  },
-  {
-   "id": "msca-doctoral-networks",
-   "name": "Marie Skłodowska-Curie Doctoral Networks",
-   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
-   "reason": "official page changed (dates or amounts may have changed)"
-  },
-  {
-   "id": "eiffel-excellence",
-   "name": "France Excellence Eiffel Scholarship",
-   "url": "https://www.campusfrance.org/fr/le-programme-de-bourses-france-excellence-eiffel",
-   "reason": "official page changed (dates or amounts may have changed)"
   },
   {
    "id": "chinese-government-scholarship",
@@ -146,6 +137,18 @@
    "id": "usp-harvard-health-policy",
    "name": "US program guide: Harvard University – PhD in Health Policy",
    "url": "https://gsas.harvard.edu/program/health-policy",
+   "reason": "deadline has passed: roll over to the next round"
+  },
+  {
+   "id": "usp-harvard-health-policy",
+   "name": "US program guide: Harvard University – PhD in Health Policy",
+   "url": "https://gsas.harvard.edu/program/health-policy",
+   "reason": "official page unreachable 3+ days: GET https://gsas.harvard.edu/program/health-policy -> HTTP 403"
+  },
+  {
+   "id": "usp-uw-biostat",
+   "name": "US program guide: University of Washington – PhD in Biostatistics",
+   "url": "https://biostat.washington.edu/apply/instructions",
    "reason": "deadline has passed: roll over to the next round"
   }
  ]
