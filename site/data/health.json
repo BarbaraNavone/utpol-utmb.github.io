@@ -1,36 +1,36 @@
 {
- "generated_at": "2026-12-02 00:13 UTC",
+ "generated_at": "2026-12-03 05:18 UTC",
  "overall": "warning",
  "aborted": "",
  "counts": {
+  "positions": 13,
+  "mentors": 18005,
+  "funding": 23,
+  "grants": 22749
+ },
+ "previous_counts": {
   "positions": 21,
   "mentors": 18019,
   "funding": 23,
   "grants": 22751
  },
- "previous_counts": {
-  "positions": 30,
-  "mentors": 18082,
-  "funding": 23,
-  "grants": 22816
- },
  "sources": {
   "NSF Award Search": {
    "status": "ok",
-   "count": 3367,
-   "last_ok": "2026-12-01",
+   "count": 3366,
+   "last_ok": "2026-12-03",
    "note": "114 search terms"
   },
   "NIH RePORTER": {
    "status": "ok",
-   "count": 18674,
-   "last_ok": "2026-12-01",
+   "count": 18673,
+   "last_ok": "2026-12-03",
    "note": "62 search terms"
   },
   "UKRI Gateway to Research": {
    "status": "ok",
    "count": 710,
-   "last_ok": "2026-12-01",
+   "last_ok": "2026-12-03",
    "note": "114 search terms"
   },
   "Australian Research Council": {
@@ -41,7 +41,7 @@
   "Curated positions file": {
    "status": "ok",
    "count": 151,
-   "last_ok": "2026-12-01",
+   "last_ok": "2026-12-03",
    "note": "hand-checked adverts in data/curated/positions.json"
   },
   "EURAXESS": {
@@ -51,9 +51,9 @@
   },
   "OpenAlex": {
    "status": "ok",
-   "count": 3025,
-   "last_ok": "2026-12-01",
-   "note": "93 new lookups today (70 matched); 3025 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
+   "count": 3015,
+   "last_ok": "2026-12-03",
+   "note": "92 new lookups today (73 matched); 3015 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
   }
  },
  "warnings": [],
@@ -81,6 +81,12 @@
    "name": "Clarendon Scholarships",
    "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
    "reason": "official page unreachable 3+ days: GET https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/"
+  },
+  {
+   "id": "msca-doctoral-networks",
+   "name": "Marie Skłodowska-Curie Doctoral Networks",
+   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+   "reason": "official page changed (dates or amounts may have changed)"
   },
   {
    "id": "eiffel-excellence",
@@ -116,7 +122,19 @@
    "id": "usp-harvard-phs",
    "name": "US program guide: Harvard University – PhD in Population Health Sciences",
    "url": "https://gsas.harvard.edu/program/population-health-sciences",
+   "reason": "deadline has passed: roll over to the next round"
+  },
+  {
+   "id": "usp-harvard-phs",
+   "name": "US program guide: Harvard University – PhD in Population Health Sciences",
+   "url": "https://gsas.harvard.edu/program/population-health-sciences",
    "reason": "official page unreachable 3+ days: GET https://gsas.harvard.edu/program/population-health-sciences -> HTTP 403"
+  },
+  {
+   "id": "usp-harvard-biostat",
+   "name": "US program guide: Harvard University – PhD in Biostatistics",
+   "url": "https://gsas.harvard.edu/programs-of-study/all/biostatistics",
+   "reason": "deadline has passed: roll over to the next round"
   },
   {
    "id": "usp-harvard-biostat",
@@ -128,25 +146,7 @@
    "id": "usp-harvard-health-policy",
    "name": "US program guide: Harvard University – PhD in Health Policy",
    "url": "https://gsas.harvard.edu/program/health-policy",
-   "reason": "official page unreachable 3+ days: GET https://gsas.harvard.edu/program/health-policy -> HTTP 403"
-  },
-  {
-   "id": "usp-duke-nursing",
-   "name": "US program guide: Duke University – PhD in Nursing",
-   "url": "https://nursing.duke.edu/academic-programs/phd-program-nursing/phd-admissions",
    "reason": "deadline has passed: roll over to the next round"
-  },
-  {
-   "id": "usp-ucsf-bms",
-   "name": "US program guide: UC San Francisco – PhD in Biomedical Sciences (BMS)",
-   "url": "https://bms.ucsf.edu/applying-bms",
-   "reason": "deadline has passed: roll over to the next round"
-  },
-  {
-   "id": "usp-harvard-bsph",
-   "name": "US program guide: Harvard University – PhD in Biological Sciences in Public Health",
-   "url": "https://gsas.harvard.edu/programs-of-study/all/biological-sciences-public-health",
-   "reason": "official page unreachable 3+ days: GET https://gsas.harvard.edu/programs-of-study/all/biological-sciences-public-he"
   }
  ]
 }
