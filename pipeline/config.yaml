@@ -29,7 +29,7 @@ sources:
   # The three below are government sources. Before switching one on, add it to the
   # disclaimer and the Play Store description (README: "Legal and Play Store checklist").
   arc: false         # Australian Research Council grants (dataportal.arc.gov.au)
-  euraxess: false    # EURAXESS (European Commission) PhD-level adverts
+  euraxess: true    # EURAXESS (European Commission) PhD-level adverts
   sheet: false       # Your Google Sheet of extra positions (see sheet_csv_url)
 
 # Never show adverts copied from these sites. jobs.ac.uk REFUSED permission on
