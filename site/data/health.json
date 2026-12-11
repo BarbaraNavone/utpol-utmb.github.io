@@ -1,36 +1,36 @@
 {
- "generated_at": "2026-12-10 21:14 UTC",
+ "generated_at": "2026-12-11 22:16 UTC",
  "overall": "error",
  "aborted": "",
  "counts": {
+  "positions": 13,
+  "mentors": 17980,
+  "funding": 23,
+  "grants": 22810
+ },
+ "previous_counts": {
   "positions": 13,
   "mentors": 18026,
   "funding": 23,
   "grants": 22856
  },
- "previous_counts": {
-  "positions": 13,
-  "mentors": 18011,
-  "funding": 23,
-  "grants": 22843
- },
  "sources": {
   "NSF Award Search": {
    "status": "ok",
-   "count": 3399,
-   "last_ok": "2026-12-10",
+   "count": 3353,
+   "last_ok": "2026-12-11",
    "note": "114 search terms"
   },
   "NIH RePORTER": {
    "status": "ok",
    "count": 18747,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "note": "62 search terms"
   },
   "UKRI Gateway to Research": {
    "status": "ok",
    "count": 710,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "note": "114 search terms"
   },
   "Australian Research Council": {
@@ -41,7 +41,7 @@
   "Curated positions file": {
    "status": "ok",
    "count": 151,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "note": "hand-checked adverts in data/curated/positions.json"
   },
   "EURAXESS": {
@@ -52,13 +52,13 @@
   },
   "OpenAlex": {
    "status": "ok",
-   "count": 3009,
-   "last_ok": "2026-12-10",
-   "note": "77 new lookups today (59 matched); 3009 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
+   "count": 3003,
+   "last_ok": "2026-12-11",
+   "note": "92 new lookups today (71 matched); 3003 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
   }
  },
  "warnings": [
-  "EURAXESS: failed (8 day(s) in a row), showing last good copy from never — 0 PhD adverts ({'listed': 0, 'opened': 0, 'cached': 0})"
+  "EURAXESS: failed (9 day(s) in a row), showing last good copy from never — 0 PhD adverts ({'listed': 0, 'opened': 0, 'cached': 0})"
  ],
  "scholarships_to_review": [
   {
