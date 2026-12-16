@@ -1,36 +1,36 @@
 {
- "generated_at": "2026-12-14 22:58 UTC",
+ "generated_at": "2026-12-16 01:33 UTC",
  "overall": "error",
  "aborted": "",
  "counts": {
+  "positions": 11,
+  "mentors": 17971,
+  "funding": 23,
+  "grants": 22823
+ },
+ "previous_counts": {
   "positions": 13,
   "mentors": 17991,
   "funding": 23,
   "grants": 22841
  },
- "previous_counts": {
-  "positions": 13,
-  "mentors": 18008,
-  "funding": 23,
-  "grants": 22855
- },
  "sources": {
   "NSF Award Search": {
    "status": "ok",
-   "count": 3376,
-   "last_ok": "2026-12-14",
+   "count": 3350,
+   "last_ok": "2026-12-16",
    "note": "114 search terms"
   },
   "NIH RePORTER": {
    "status": "ok",
-   "count": 18759,
-   "last_ok": "2026-12-14",
+   "count": 18763,
+   "last_ok": "2026-12-16",
    "note": "62 search terms"
   },
   "UKRI Gateway to Research": {
    "status": "ok",
-   "count": 706,
-   "last_ok": "2026-12-14",
+   "count": 710,
+   "last_ok": "2026-12-16",
    "note": "114 search terms"
   },
   "Australian Research Council": {
@@ -41,7 +41,7 @@
   "Curated positions file": {
    "status": "ok",
    "count": 151,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-16",
    "note": "hand-checked adverts in data/curated/positions.json"
   },
   "EURAXESS": {
@@ -52,13 +52,13 @@
   },
   "OpenAlex": {
    "status": "ok",
-   "count": 2996,
-   "last_ok": "2026-12-14",
-   "note": "91 new lookups today (73 matched); 2996 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
+   "count": 2997,
+   "last_ok": "2026-12-16",
+   "note": "92 new lookups today (73 matched); 2997 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
   }
  },
  "warnings": [
-  "EURAXESS: failed (12 day(s) in a row), showing last good copy from never — 0 PhD adverts ({'listed': 0, 'opened': 0, 'cached': 0})"
+  "EURAXESS: failed (13 day(s) in a row), showing last good copy from never — 0 PhD adverts ({'listed': 0, 'opened': 0, 'cached': 0})"
  ],
  "scholarships_to_review": [
   {
@@ -122,12 +122,6 @@
    "reason": "deadline has passed: roll over to the next round"
   },
   {
-   "id": "stipendium-hungaricum",
-   "name": "Stipendium Hungaricum",
-   "url": "https://stipendiumhungaricum.hu/apply/",
-   "reason": "official page changed (dates or amounts may have changed)"
-  },
-  {
    "id": "usp-harvard-phs",
    "name": "US program guide: Harvard University – PhD in Population Health Sciences",
    "url": "https://gsas.harvard.edu/program/population-health-sciences",
@@ -150,6 +144,12 @@
    "name": "US program guide: Harvard University – PhD in Biostatistics",
    "url": "https://gsas.harvard.edu/programs-of-study/all/biostatistics",
    "reason": "official page unreachable 3+ days: GET https://gsas.harvard.edu/programs-of-study/all/biostatistics -> HTTP 403"
+  },
+  {
+   "id": "usp-harvard-health-policy",
+   "name": "US program guide: Harvard University – PhD in Health Policy",
+   "url": "https://gsas.harvard.edu/program/health-policy",
+   "reason": "deadline has passed: roll over to the next round"
   }
  ]
 }
