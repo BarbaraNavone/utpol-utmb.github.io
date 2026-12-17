@@ -1,36 +1,36 @@
 {
- "generated_at": "2026-12-16 16:15 UTC",
+ "generated_at": "2026-12-17 12:00 UTC",
  "overall": "error",
  "aborted": "",
  "counts": {
+  "positions": 11,
+  "mentors": 17988,
+  "funding": 23,
+  "grants": 22839
+ },
+ "previous_counts": {
   "positions": 11,
   "mentors": 18004,
   "funding": 23,
   "grants": 22861
  },
- "previous_counts": {
-  "positions": 11,
-  "mentors": 17971,
-  "funding": 23,
-  "grants": 22823
- },
  "sources": {
   "NSF Award Search": {
    "status": "ok",
-   "count": 3388,
-   "last_ok": "2026-12-16",
+   "count": 3372,
+   "last_ok": "2026-12-17",
    "note": "114 search terms"
   },
   "NIH RePORTER": {
    "status": "ok",
-   "count": 18763,
-   "last_ok": "2026-12-16",
+   "count": 18761,
+   "last_ok": "2026-12-17",
    "note": "62 search terms"
   },
   "UKRI Gateway to Research": {
    "status": "ok",
-   "count": 710,
-   "last_ok": "2026-12-16",
+   "count": 706,
+   "last_ok": "2026-12-17",
    "note": "114 search terms"
   },
   "Australian Research Council": {
@@ -41,7 +41,7 @@
   "Curated positions file": {
    "status": "ok",
    "count": 151,
-   "last_ok": "2026-12-16",
+   "last_ok": "2026-12-17",
    "note": "hand-checked adverts in data/curated/positions.json"
   },
   "EURAXESS": {
@@ -52,13 +52,13 @@
   },
   "OpenAlex": {
    "status": "ok",
-   "count": 3007,
-   "last_ok": "2026-12-16",
-   "note": "92 new lookups today (65 matched); 3007 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
+   "count": 3005,
+   "last_ok": "2026-12-17",
+   "note": "93 new lookups today (69 matched); 3005 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
   }
  },
  "warnings": [
-  "EURAXESS: failed (14 day(s) in a row), showing last good copy from never — 0 PhD adverts ({'listed': 0, 'opened': 0, 'cached': 0})"
+  "EURAXESS: failed (15 day(s) in a row), showing last good copy from never — 0 PhD adverts ({'listed': 0, 'opened': 0, 'cached': 0})"
  ],
  "scholarships_to_review": [
   {
