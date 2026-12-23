@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-22 12:54 UTC",
- "data_date": "2026-12-22",
+ "generated_at": "2026-12-23 12:32 UTC",
+ "data_date": "2026-12-23",
  "counts": {
   "positions": 10,
-  "mentors": 17981,
+  "mentors": 17984,
   "funding": 23,
-  "grants": 22837
+  "grants": 22831
  },
  "subjects": [
   {
@@ -20,7 +20,7 @@
     {
      "id": "infectious-disease-epi",
      "name": "Infectious Disease Epidemiology",
-     "n": 352
+     "n": 350
     },
     {
      "id": "aging-gerontology",
@@ -30,7 +30,7 @@
     {
      "id": "health-policy",
      "name": "Health Systems & Policy",
-     "n": 1024
+     "n": 1025
     },
     {
      "id": "biostatistics",
@@ -40,7 +40,7 @@
     {
      "id": "global-environmental-health",
      "name": "Global & Environmental Health",
-     "n": 666
+     "n": 664
     },
     {
      "id": "digital-health",
@@ -50,12 +50,12 @@
     {
      "id": "maternal-child-health",
      "name": "Maternal & Child Health",
-     "n": 513
+     "n": 511
     },
     {
      "id": "health-behaviour",
      "name": "Health Behaviour & Promotion",
-     "n": 797
+     "n": 798
     },
     {
      "id": "public-health-general",
@@ -63,7 +63,7 @@
      "n": 6
     }
    ],
-   "n": 2256
+   "n": 2254
   },
   {
    "id": "biological-sciences",
@@ -72,22 +72,22 @@
     {
      "id": "molecular-biology",
      "name": "Molecular Biology",
-     "n": 1926
+     "n": 1921
     },
     {
      "id": "cell-biology",
      "name": "Cell Biology",
-     "n": 649
+     "n": 650
     },
     {
      "id": "microbiology",
      "name": "Microbiology",
-     "n": 1098
+     "n": 1099
     },
     {
      "id": "virology-parasitology",
      "name": "Virology & Parasitology",
-     "n": 533
+     "n": 531
     },
     {
      "id": "biochemistry",
@@ -97,7 +97,7 @@
     {
      "id": "pharmacology",
      "name": "Pharmacology & Pharmaceutical Sciences",
-     "n": 612
+     "n": 611
     },
     {
      "id": "genetics",
@@ -107,12 +107,12 @@
     {
      "id": "neuroscience",
      "name": "Neuroscience",
-     "n": 1622
+     "n": 1624
     },
     {
      "id": "immunology",
      "name": "Immunology",
-     "n": 2051
+     "n": 2048
     },
     {
      "id": "ecology-evolution",
@@ -122,15 +122,15 @@
     {
      "id": "physiology",
      "name": "Physiology & Biophysics",
-     "n": 1299
+     "n": 1297
     },
     {
      "id": "biological-sciences-general",
      "name": "General",
-     "n": 33
+     "n": 34
     }
    ],
-   "n": 5830
+   "n": 5826
   },
   {
    "id": "medicine",
@@ -139,27 +139,27 @@
     {
      "id": "oncology",
      "name": "Cancer & Oncology",
-     "n": 1298
+     "n": 1302
     },
     {
      "id": "cardiovascular",
      "name": "Cardiovascular Medicine",
-     "n": 1326
+     "n": 1328
     },
     {
      "id": "neurology",
      "name": "Neurology",
-     "n": 952
+     "n": 953
     },
     {
      "id": "psychiatry",
      "name": "Psychiatry & Mental Health",
-     "n": 1087
+     "n": 1086
     },
     {
      "id": "infectious-diseases",
      "name": "Infectious Diseases (Clinical)",
-     "n": 1205
+     "n": 1203
     },
     {
      "id": "palliative-care",
@@ -169,17 +169,17 @@
     {
      "id": "endocrinology",
      "name": "Diabetes",
-     "n": 960
+     "n": 961
     },
     {
      "id": "surgery-acute",
      "name": "Surgery",
-     "n": 1033
+     "n": 1034
     },
     {
      "id": "imaging",
      "name": "Medical Imaging & Radiology",
-     "n": 856
+     "n": 854
     },
     {
      "id": "respiratory-renal",
@@ -189,7 +189,7 @@
     {
      "id": "womens-health",
      "name": "Women's & Reproductive Health",
-     "n": 320
+     "n": 321
     },
     {
      "id": "medicine-general",
@@ -216,7 +216,7 @@
     {
      "id": "rehabilitation",
      "name": "Rehabilitation & Therapy",
-     "n": 103
+     "n": 104
     },
     {
      "id": "dentistry",
@@ -229,7 +229,7 @@
      "n": 6
     }
    ],
-   "n": 230
+   "n": 231
   },
   {
    "id": "psychology",
@@ -243,7 +243,7 @@
     {
      "id": "cognitive-psychology",
      "name": "Cognitive & Experimental Psychology",
-     "n": 283
+     "n": 282
     },
     {
      "id": "developmental-psychology",
@@ -261,7 +261,7 @@
      "n": 17
     }
    ],
-   "n": 383
+   "n": 382
   },
   {
    "id": "engineering",
@@ -270,17 +270,17 @@
     {
      "id": "biomedical-engineering",
      "name": "Biomedical Engineering",
-     "n": 156
+     "n": 154
     },
     {
      "id": "electrical-engineering",
      "name": "Electrical & Electronic Engineering",
-     "n": 120
+     "n": 116
     },
     {
      "id": "mechanical-engineering",
      "name": "Mechanical & Aerospace Engineering",
-     "n": 92
+     "n": 89
     },
     {
      "id": "civil-engineering",
@@ -290,17 +290,17 @@
     {
      "id": "chemical-engineering",
      "name": "Chemical Engineering",
-     "n": 29
+     "n": 28
     },
     {
      "id": "materials",
      "name": "Materials Science",
-     "n": 112
+     "n": 115
     },
     {
      "id": "energy",
      "name": "Energy & Sustainability Engineering",
-     "n": 120
+     "n": 119
     },
     {
      "id": "environmental-engineering",
@@ -310,15 +310,15 @@
     {
      "id": "robotics-control",
      "name": "Robotics",
-     "n": 161
+     "n": 164
     },
     {
      "id": "engineering-general",
      "name": "General",
-     "n": 66
+     "n": 65
     }
    ],
-   "n": 670
+   "n": 662
   },
   {
    "id": "computer-data-science",
@@ -332,17 +332,17 @@
     {
      "id": "computer-vision",
      "name": "Computer Vision & Graphics",
-     "n": 131
+     "n": 132
     },
     {
      "id": "data-science",
      "name": "Data Science & Statistics",
-     "n": 316
+     "n": 315
     },
     {
      "id": "software-systems",
      "name": "Software",
-     "n": 210
+     "n": 208
     },
     {
      "id": "hci",
@@ -352,15 +352,15 @@
     {
      "id": "theory-computing",
      "name": "Theoretical Computer Science",
-     "n": 246
+     "n": 245
     },
     {
      "id": "computer-data-science-general",
      "name": "General",
-     "n": 117
+     "n": 120
     }
    ],
-   "n": 1084
+   "n": 1083
   },
   {
    "id": "physical-sciences",
@@ -369,12 +369,12 @@
     {
      "id": "physics",
      "name": "Physics",
-     "n": 205
+     "n": 204
     },
     {
      "id": "astronomy",
      "name": "Astronomy & Space Science",
-     "n": 46
+     "n": 47
     },
     {
      "id": "chemistry",
@@ -384,17 +384,17 @@
     {
      "id": "mathematics",
      "name": "Mathematics",
-     "n": 96
+     "n": 98
     },
     {
      "id": "earth-sciences",
      "name": "Earth Sciences & Geology",
-     "n": 78
+     "n": 76
     },
     {
      "id": "climate",
      "name": "Climate & Atmospheric Science",
-     "n": 84
+     "n": 86
     },
     {
      "id": "physical-sciences-general",
@@ -416,7 +416,7 @@
     {
      "id": "agriculture",
      "name": "Agriculture & Plant Science",
-     "n": 111
+     "n": 112
     },
     {
      "id": "animal-veterinary",
@@ -426,12 +426,12 @@
     {
      "id": "food-science",
      "name": "Food Science",
-     "n": 21
+     "n": 22
     },
     {
      "id": "environment-conservation",
      "name": "Environmental Science & Conservation",
-     "n": 190
+     "n": 191
     },
     {
      "id": "agriculture-one-health-general",
@@ -439,7 +439,7 @@
      "n": 55
     }
    ],
-   "n": 295
+   "n": 301
   },
   {
    "id": "social-sciences",
@@ -448,7 +448,7 @@
     {
      "id": "sociology-politics",
      "name": "Sociology & Political Science",
-     "n": 81
+     "n": 79
     },
     {
      "id": "anthropology",
@@ -458,17 +458,17 @@
     {
      "id": "geography-development",
      "name": "Geography",
-     "n": 140
+     "n": 144
     },
     {
      "id": "demography",
      "name": "Demography & Population Studies",
-     "n": 33
+     "n": 35
     },
     {
      "id": "law",
      "name": "Law & Criminology",
-     "n": 42
+     "n": 43
     },
     {
      "id": "communication",
@@ -483,10 +483,10 @@
     {
      "id": "social-sciences-general",
      "name": "General",
-     "n": 48
+     "n": 49
     }
    ],
-   "n": 218
+   "n": 224
   },
   {
    "id": "economics",
@@ -527,7 +527,7 @@
     {
      "id": "education-research",
      "name": "Education Research",
-     "n": 118
+     "n": 120
     },
     {
      "id": "educational-technology",
@@ -537,10 +537,10 @@
     {
      "id": "education-general",
      "name": "General",
-     "n": 21
+     "n": 20
     }
    ],
-   "n": 101
+   "n": 100
   },
   {
    "id": "business",
@@ -549,7 +549,7 @@
     {
      "id": "management",
      "name": "Management & Strategy",
-     "n": 92
+     "n": 94
     },
     {
      "id": "marketing-operations",
@@ -559,10 +559,10 @@
     {
      "id": "business-general",
      "name": "General",
-     "n": 4
+     "n": 3
     }
    ],
-   "n": 62
+   "n": 63
   },
   {
    "id": "humanities",
@@ -608,10 +608,10 @@
     {
      "id": "other-general",
      "name": "General",
-     "n": 805
+     "n": 811
     }
    ],
-   "n": 805
+   "n": 811
   }
  ],
  "countries": [
@@ -664,13 +664,13 @@
  ],
  "offline": false,
  "source_status": {
-  "NSF Award Search": "ok (3350)",
-  "NIH RePORTER": "ok (18778)",
+  "NSF Award Search": "ok (3348)",
+  "NIH RePORTER": "ok (18774)",
   "UKRI Gateway to Research": "failed (709)",
   "Australian Research Council": "off (0)",
   "Curated positions file": "ok (151)",
   "EURAXESS": "failed (0)",
-  "OpenAlex": "ok (3021)"
+  "OpenAlex": "ok (3019)"
  },
  "health": "error"
 }
